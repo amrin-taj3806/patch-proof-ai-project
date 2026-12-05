@@ -1,0 +1,4 @@
+name: PATCH PROOF AI – Local
+values:
+  - key: base_url
+    value: ''
